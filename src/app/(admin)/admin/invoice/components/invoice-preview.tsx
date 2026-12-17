@@ -84,7 +84,7 @@ const EMAIL_TEMPLATE = ({
 <p>Kind regards,</p>
 <p><strong>Tanvir Ahmad</strong><br>
 RPL Fast Track<br>
-📞 <a href="tel:+61483921139" style="color: #333333; text-decoration: none;">+61 483 921 139</a><br>
+📞 <a href="tel:+61468285236" style="color: #333333; text-decoration: none;">+61 468 285 236</a><br>
 🌐 <a href="https://www.rplfastrack.com" style="color: #1a73e8; text-decoration: none;">www.rplfastrack.com</a></p>`;
 
 function getFirstName(fullName: string) {

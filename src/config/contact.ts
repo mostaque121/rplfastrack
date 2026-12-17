@@ -1,10 +1,10 @@
 export const contactInfo = {
-  phone: "+61 483 921 139",
-  phoneHref: "tel:+61483921139",
+  phone: "+61 468 285 236",
+  phoneHref: "tel:+61468285236",
   email: "info@rplfastrack.com",
   emailHref: "mailto:info@rplfastrack.com",
-  whatsapp: "+61 483 921 139",
-  whatsappHref: "https://wa.me/61483921139",
+  whatsapp: "+61 468 285 236",
+  whatsappHref: "https://wa.me/61468285236",
   address: "41 Hilton Way, Melton West VIC 3337, Australia",
 } as const;
 
